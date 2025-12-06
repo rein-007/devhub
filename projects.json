@@ -1,0 +1,13 @@
+{
+  "projects": [
+    "rock-paper-scissors",
+    "odin-recipes",
+    "landing-page",
+    "sign-up-form",
+    "etch-a-sketch",
+    "calculator",
+    "css-exercises",
+    "javascript-exercises",
+    "admin-dashboard"
+  ]
+}
